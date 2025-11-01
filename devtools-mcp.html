@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevTools MCP - Google DevFest Workshop</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>DevFest Workshop</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="gdg-devfest.html">GDG & DevFest</a></li>
+                    <li><a href="devtools-mcp.html" class="active">DevTools MCP</a></li>
+                    <li><a href="about.html">关于我</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h2>Chrome DevTools MCP Server</h2>
+                <p>将强大的 DevTools 功能集成到 AI 开发工作流中</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="mcp-intro">
+                    <div class="intro-text">
+                        <h3>🔧 什么是 DevTools MCP Server？</h3>
+                        <p>Chrome DevTools MCP Server 是一个基于 Model Context Protocol (MCP) 的工具，它将 Chrome 浏览器的开发者工具功能暴露给 AI 助手使用，让 AI 能够直接操作网页、调试代码、分析性能等。</p>
+                    </div>
+                    <div class="intro-visual">
+                        <div class="mcp-diagram">
+                            <div class="mcp-component ai">AI Assistant</div>
+                            <div class="mcp-component mcp">MCP Server</div>
+                            <div class="mcp-component devtools">Chrome DevTools</div>
+                            <div class="mcp-arrows">
+                                <span>↕️</span>
+                                <span>↕️</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card detailed">
+                        <h4>🎯 核心功能</h4>
+                        <ul>
+                            <li>DOM 操作和样式调整</li>
+                            <li>网络请求监控和分析</li>
+                            <li>JavaScript 调试和执行</li>
+                            <li>性能分析和优化</li>
+                            <li>控制台日志查看</li>
+                        </ul>
+                    </div>
+
+                    <div class="feature-card detailed">
+                        <h4>💡 使用场景</h4>
+                        <ul>
+                            <li>AI 辅助网页调试</li>
+                            <li>自动化测试和质量检查</li>
+                            <li>实时样式调整和优化</li>
+                            <li>性能问题诊断</li>
+                            <li>开发者工具学习</li>
+                        </ul>
+                    </div>
+
+                    <div class="feature-card detailed">
+                        <h4>🚀 技术特点</h4>
+                        <ul>
+                            <li>基于 MCP 标准协议</li>
+                            <li>实时双向通信</li>
+                            <li>支持多种 DevTools API</li>
+                            <li>易于集成和扩展</li>
+                            <li>安全权限控制</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="code-example">
+                    <h3>💻 示例代码</h3>
+                    <div class="code-block">
+                        <pre><code>// 使用 MCP Server 操作页面样式
+await mcp_devtools.executeScript(`
+  document.querySelector('.hero').style.backgroundColor = '#87CEEB';
+`);
+
+// 获取页面元素信息
+const element = await mcp_devtools.querySelector('.totoro');
+console.log('Element found:', element);
+
+// 监控网络请求
+await mcp_devtools.startNetworkMonitoring();
+</code></pre>
+                    </div>
+                </div>
+
+                <div class="workflow-section">
+                    <h3>🔄 工作流程</h3>
+                    <div class="workflow-steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>连接浏览器</h4>
+                                <p>启动 Chrome 并启用远程调试端口</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>启动 MCP Server</h4>
+                                <p>运行 DevTools MCP Server 服务</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>AI 助手集成</h4>
+                                <p>配置 AI 助手连接 MCP Server</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h4>开始协作</h4>
+                                <p>AI 可以直接操作和调试网页</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Google DevFest Workshop. Made with 🌸 and 💻</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

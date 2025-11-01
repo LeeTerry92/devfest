@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我 - Google DevFest Workshop</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>DevFest Workshop</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="gdg-devfest.html">GDG & DevFest</a></li>
+                    <li><a href="devtools-mcp.html">DevTools MCP</a></li>
+                    <li><a href="about.html" class="active">关于我</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h2>关于 Sankai</h2>
+                <p>全栈开发工程师 / 技术爱好者</p>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <div class="container">
+                <div class="profile-container">
+                    <div class="profile-info">
+                        <div class="profile-avatar">
+                            <div class="avatar-placeholder">
+                                <div class="totoro-small">
+                                    <div class="totoro-body-small"></div>
+                                    <div class="totoro-eyes-small"></div>
+                                    <div class="totoro-smile-small"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <h3>Sankai</h3>
+                        <p class="title">全栈开发工程师</p>
+                        <div class="contact-info">
+                            <a href="mailto:your-email@example.com" class="contact-link">📧 Email</a>
+                            <a href="#" class="contact-link">🔗 Link</a>
+                        </div>
+                    </div>
+
+                    <div class="profile-bio">
+                        <h4>👋 你好！</h4>
+                        <p>我是 Sankai，一名热爱技术的全栈开发工程师。我对 Web 开发、AI 技术和开发工具优化充满热情。</p>
+                        <p>在这次 DevFest Workshop 中，我将分享关于 Chrome DevTools MCP Server 的开发经验，希望能帮助大家更好地理解和运用这个强大的工具。</p>
+                    </div>
+                </div>
+
+                <div class="interests-section">
+                    <h3>🎯 兴趣爱好</h3>
+                    <div class="interests-grid">
+                        <div class="interest-item">
+                            <div class="interest-icon">💻</div>
+                            <h4>Coding</h4>
+                            <p>热爱编程，享受创造的过程</p>
+                        </div>
+                        <div class="interest-item">
+                            <div class="interest-icon">🏋️</div>
+                            <h4>健身</h4>
+                            <p>保持身体健康，平衡工作与生活</p>
+                        </div>
+                        <div class="interest-item">
+                            <div class="interest-icon">🔢</div>
+                            <h4>数独</h4>
+                            <p>逻辑推理训练，思维挑战</p>
+                        </div>
+                        <div class="interest-item">
+                            <div class="interest-icon">🎬</div>
+                            <h4>电影</h4>
+                            <p>喜欢吉卜力工作室的作品</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sudoku-section">
+                    <h3>🎮 数独游戏</h3>
+                    <div class="sudoku-container">
+                        <div class="sudoku-board" id="sudoku-board">
+                            <!-- 数独格子将通过 JavaScript 生成 -->
+                        </div>
+                        <div class="sudoku-controls">
+                            <button class="btn btn-primary" onclick="newSudokuGame()">新游戏</button>
+                            <button class="btn btn-secondary" onclick="checkSudokuSolution()">检查答案</button>
+                            <button class="btn btn-secondary" onclick="getSudokuHint()">提示</button>
+                        </div>
+                        <div class="sudoku-message" id="sudoku-message"></div>
+                    </div>
+                </div>
+
+                <div class="skills-section">
+                    <h3>🛠️ 技能专长</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <h4>前端开发</h4>
+                            <div class="skill-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">React</span>
+                                <span class="tag">Vue.js</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <h4>后端开发</h4>
+                            <div class="skill-tags">
+                                <span class="tag">Node.js</span>
+                                <span class="tag">Python</span>
+                                <span class="tag">Express</span>
+                                <span class="tag">MongoDB</span>
+                                <span class="tag">PostgreSQL</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <h4>开发工具</h4>
+                            <div class="skill-tags">
+                                <span class="tag">Git</span>
+                                <span class="tag">Docker</span>
+                                <span class="tag">CI/CD</span>
+                                <span class="tag">Chrome DevTools</span>
+                                <span class="tag">VS Code</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Google DevFest Workshop. Made with 🌸 and 💻</p>
+        </div>
+    </footer>
+
+    <script src="js/sudoku.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
